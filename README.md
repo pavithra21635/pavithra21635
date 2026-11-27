@@ -33,8 +33,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🛰️ SapSync Middleware
-*SAP Integration System*
+### 🛰️ SAP Integration System
 
 Automated data transfer between SAP and external DBs using **.NET Core MVC** & **Entity Framework**. Features real-time logging and manual re-trigger capabilities.
 
@@ -45,8 +44,7 @@ Automated data transfer between SAP and external DBs using **.NET Core MVC** & *
 </td>
 <td width="50%" valign="top">
 
-### 🚆 RailPulse
-*Real-Time Transit Monitor*
+### 🚆 Real-Time Transit Monitor
 
 Transit tracking system monitoring Sri Lankan trains at 1-min intervals. Built with **Node.js** backend and an interactive **React Map** frontend.
 
@@ -59,8 +57,7 @@ Transit tracking system monitoring Sri Lankan trains at 1-min intervals. Built w
 <tr>
 <td width="50%" valign="top">
 
-### 📅 NexusPlan
-*Enterprise Task Management*
+### 📅 Enterprise Task Management
 
 Taskly productivity suite with drag-and-drop task boards and priority dashboards. Built using **.NET Core** and **Clean Architecture**.
 
@@ -71,8 +68,7 @@ Taskly productivity suite with drag-and-drop task boards and priority dashboards
 </td>
 <td width="50%" valign="top">
 
-### 🏨 LushLogix
-*Resort Management Platform*
+### 🏨 Resort Management Platform
 
 Comprehensive desktop system for guest reservations and resort operations. Implemented using **WPF** and **MVVM** pattern.
 
